@@ -3398,5 +3398,35 @@
     "rawWpm": 87.94,
     "timestamp": 1794854462000,
     "wpm": 86.34
+  },
+  {
+    "accuracy": 95.87,
+    "consistency": 68.82,
+    "language": "english_1k",
+    "mode": "time",
+    "mode2": "15",
+    "rawWpm": 92.74,
+    "timestamp": 1795290004000,
+    "wpm": 87.14
+  },
+  {
+    "accuracy": 83.96,
+    "consistency": 68.38,
+    "language": "english_1k",
+    "mode": "time",
+    "mode2": "15",
+    "rawWpm": 78.35,
+    "timestamp": 1795290019000,
+    "wpm": 66.36
+  },
+  {
+    "accuracy": 96.06,
+    "consistency": 75.28,
+    "language": "english_1k",
+    "mode": "time",
+    "mode2": "15",
+    "rawWpm": 99.93,
+    "timestamp": 1795290112000,
+    "wpm": 88.74
   }
 ]
